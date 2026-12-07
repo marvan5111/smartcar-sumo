@@ -1,0 +1,5 @@
+model,prompt,correct_cause,unrelated_evidence,correct_severity,actionable,grounded,words,seconds
+llama3.2:3b,v1,52.0,48.0,1.0,100.0,0.992,77.99,0.811
+llama3.2:3b,v2,100.0,0.0,100.0,100.0,1.0,73.7,0.667
+qwen2.5:3b,v1,40.0,60.0,0.0,100.0,0.902,76.75,1.269
+qwen2.5:3b,v2,100.0,0.0,100.0,97.0,0.871,70.43,0.641

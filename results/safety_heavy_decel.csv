@@ -1,0 +1,4 @@
+policy,faulty_cars,collisions_faulty,collisions_all,near_miss_s_per_faulty_car,saturated_brake_s_per_faulty_car,faulty_detected_pct,mean_detect_delay_s,false_alarm_pct,mean_trip_faulty_s,mean_trip_all_s,cautious,coll_events,coll_junction,coll_road,type_collision,type_junction
+no_ai,782,0,0,4.69,4.25,0.0,,0.0,125.1,126.3,decel,0,0,0,,
+ml_alert,782,110,188,4.03,3.91,99.1,8.2,3.1,119.8,124.1,decel,115,13,102,102.0,13.0
+oracle,782,119,188,4.39,3.79,100.0,0.0,0.0,124.0,127.2,decel,110,14,96,96.0,14.0

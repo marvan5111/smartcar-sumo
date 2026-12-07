@@ -1,0 +1,18 @@
+Data: 96629 readings, 4361 cars, train cars 3270, test cars 1091
+
+1. Fault classifier (random forest), per reading
+              precision    recall  f1-score   support
+
+        none      0.984     0.986     0.985     17276
+  brake_fade      0.921     0.898     0.909      2677
+   worn_pads      1.000     1.000     1.000      2622
+   slow_leak      0.977     0.994     0.985      1891
+
+    accuracy                          0.978     24466
+   macro avg      0.970     0.970     0.970     24466
+weighted avg      0.978     0.978     0.978     24466
+
+Per car (majority vote) accuracy: 0.993
+
+2. Anomaly detector (Isolation Forest, trained on normal cars only)
+   fault vs normal  precision 0.701  recall 0.558  F1 0.621

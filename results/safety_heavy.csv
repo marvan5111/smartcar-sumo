@@ -1,0 +1,4 @@
+policy,faulty_cars,collisions_faulty,collisions_all,near_miss_s_per_faulty_car,saturated_brake_s_per_faulty_car,faulty_detected_pct,mean_detect_delay_s,false_alarm_pct,mean_trip_faulty_s,mean_trip_all_s
+no_ai,782,0,0,4.69,4.25,0.0,,0.0,125.1,126.3
+ml_alert,782,12,18,2.2,2.07,99.1,8.2,2.6,140.3,132.8
+oracle,782,9,17,1.95,1.97,100.0,0.0,0.0,139.1,133.6

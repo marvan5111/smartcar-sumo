@@ -1,0 +1,4 @@
+policy,near_miss_s_per_faulty_car,saturated_brake_s_per_faulty_car
+no_ai,4.69,4.25
+ml_alert,2.22,2.14
+oracle,1.92,2.03
