@@ -4,3 +4,4 @@ data/*.csv
 data_exp/
 models/*.joblib
 patch*.py
+trips.trips.xml
